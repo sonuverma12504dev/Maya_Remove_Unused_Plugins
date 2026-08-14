@@ -44,5 +44,4 @@ def remove_unused_plugins():
         print(" - {}".format(plugin))
 
 
-# Run the function
 remove_unused_plugins()
