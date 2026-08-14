@@ -2,16 +2,7 @@ import maya.cmds as cmds
 
 
 def remove_unused_plugins():
-    """
-    Remove loaded Maya plugins that are not being used by the current scene.
-
-    Workflow:
-    1. Get all currently loaded plugins.
-    2. Check whether each plugin has dependent nodes in the scene.
-    3. If no dependent nodes are found, consider the plugin unused.
-    4. Unload the unused plugin.
-    """
-
+    
     # Get all plugins that are currently loaded in Maya
     loaded_plugins = cmds.pluginInfo(query=True, listPlugins=True) or []
 
